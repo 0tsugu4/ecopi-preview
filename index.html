@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecopi | Construção e reforma de frigoríficos em Goiânia (GO)</title>
+<meta name="description" content="Engenharia especializada em construção e reforma de frigoríficos desde 1979. Projetos de abate, processamento, câmaras frias e ampliações. Goiânia (GO).">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a2a66">
+<meta property="og:title" content="Ecopi | Construção e reforma de frigoríficos">
+<meta property="og:description" content="Mais de 45 anos de engenharia dedicada a frigoríficos: novas plantas, reformas, ampliações e câmaras frias.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<!-- Descomentar ao publicar, com a URL final:
+<link rel="canonical" href="https://DOMINIO/">
+<meta property="og:url" content="https://DOMINIO/">
+<meta property="og:image" content="https://DOMINIO/imagens/fotos/frigorifico-docas-1920.webp">
+-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="fontes/montserrat-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="imagens/fotos/frigorifico-docas-1920.webp" imagesrcset="imagens/fotos/frigorifico-docas-960.webp 960w, imagens/fotos/frigorifico-docas-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "Ecopi",
+  "legalName": "Habitação Empreendimentos e Projetos Ltda.",
+  "taxID": "02.702.421/0001-90",
+  "foundingDate": "1979-07-10",
+  "description": "Engenharia especializada em construção e reforma de frigoríficos.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Goiânia", "addressRegion": "GO", "addressCountry": "BR" },
+  "areaServed": "BR",
+  "knowsAbout": ["Construção de frigoríficos", "Reforma de frigoríficos", "Câmaras frias", "Ampliação de plantas industriais"]
+}
+</script>
+<style>
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:700 800;font-display:swap;src:url(fontes/montserrat-latin.woff2) format('woff2')}
+@font-face{font-family:'Open Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(fontes/open-sans-latin.woff2) format('woff2')}
+:root{
+  --navy:#0a2a66; --navy-2:#06214f; --azul:#1450c8; --azul-faixa:#0d47b0;
+  --menta:#03d5a3; --menta-forte:#12e0a6; --verde:#10d684; --whats:#168f45;
+  --texto:#1a1a1a; --texto-2:#4a5568; --fundo-2:#eef2f7; --borda:#dde3ec;
+  --titulo:'Montserrat',system-ui,sans-serif; --corpo:'Open Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:var(--corpo);font-size:1.0625rem;line-height:1.6;color:var(--texto);background:#fff;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titulo);margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:1350px;margin:0 auto;padding:0 24px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid var(--menta);outline-offset:3px;border-radius:4px}
+.pular{position:absolute;left:12px;top:-60px;z-index:100;background:var(--navy);color:#fff;padding:12px 16px;border-radius:6px;text-decoration:none;font-weight:600}
+.pular:focus{top:12px}
+.ico{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico-cheio{fill:currentColor;stroke:none}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:8px;font-family:var(--corpo);font-weight:700;font-size:1.0625rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(3,30,80,.22)}
+.btn:active{transform:translateY(0)}
+.btn .ico{width:22px;height:22px}
+.btn-menta{background:var(--menta);color:var(--navy-2)}
+.btn-menta:hover{background:var(--menta-forte)}
+.btn-verde{background:var(--verde);color:var(--navy-2)}
+.btn-contorno{border-color:#fff;color:#fff;background:rgba(255,255,255,.04)}
+.btn-contorno:hover{background:rgba(255,255,255,.12)}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 var(--borda)}
+.topo .wrap{display:flex;align-items:center;gap:24px;min-height:64px}
+.marca{display:flex;align-items:center;gap:20px;text-decoration:none;min-height:44px}
+.marca img{height:50px;width:auto}
+.marca-sub{display:none;padding-left:20px;border-left:2px solid #c9d2e0;font-family:var(--corpo);font-weight:700;font-size:.8125rem;line-height:1.3;color:var(--navy);text-transform:uppercase;letter-spacing:.01em}
+.menu{margin-left:auto}
+.menu ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+.menu a{display:flex;align-items:center;min-height:44px;padding:0 14px;font-weight:600;font-size:.9375rem;color:var(--navy);text-decoration:none;position:relative}
+.menu a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:3px;border-radius:2px;background:var(--menta);transform:scaleX(0);transition:transform .2s ease}
+.menu a:hover::after,.menu a[aria-current="true"]::after{transform:scaleX(1)}
+.menu a[aria-current="true"]{color:var(--azul)}
+.topo .btn{min-height:44px;padding:8px 18px;font-size:.9375rem}
+.topo-cta{display:none}
+.abrir-menu{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;border:0;background:transparent;color:var(--navy);border-radius:8px;cursor:pointer}
+.abrir-menu .ico{width:28px;height:28px;stroke-width:2}
+@media (max-width:959px){
+  .menu{position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 12px 24px rgba(3,30,80,.12);display:none}
+  .menu.aberto{display:block}
+  .menu ul{flex-direction:column;padding:8px 16px 16px}
+  .menu a{min-height:48px;font-size:1.0625rem}
+  .menu a::after{left:14px;right:auto;width:28px;bottom:8px}
+}
+@media (min-width:960px){
+  .abrir-menu{display:none}
+  .topo-cta{display:inline-flex}
+  .topo .wrap{min-height:64px}
+}
+@media (min-width:1180px){.marca-sub{display:block}}
+
+/* Hero */
+.hero{position:relative;color:#fff;background:var(--navy-2);overflow:hidden;isolation:isolate}
+.hero-foto{position:absolute;inset:0;z-index:-2}
+@media (min-width:960px){.hero-foto{left:30%}}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 75%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(6,38,98,.97) 0%,rgba(8,52,120,.92) 32%,rgba(12,70,150,.55) 45%,rgba(20,80,170,.08) 66%),
+  linear-gradient(0deg,rgba(6,33,79,.55) 0%,rgba(6,33,79,0) 35%)}
+.hero .wrap{padding-top:22px;padding-bottom:26px}
+@media (max-width:959px){
+  .hero::before{background:linear-gradient(180deg,rgba(6,38,98,.93),rgba(8,52,120,.86) 70%,rgba(6,33,79,.92))}
+  .hero .wrap{padding-top:32px;padding-bottom:36px}
+  .hero .olho{font-size:.75rem;letter-spacing:.05em;gap:12px}
+  .hero .olho::before{width:24px}
+}
+.olho{display:flex;align-items:center;gap:16px;font-family:var(--titulo);font-weight:700;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:#e8f0ff}
+.olho::before{content:"";width:48px;height:4px;border-radius:2px;background:var(--menta);flex:none}
+.hero h1{margin-top:14px;font-weight:800;font-size:clamp(2.2rem,3.3vw,3.15rem);line-height:.98;letter-spacing:-.01em;max-width:13ch;text-shadow:0 2px 18px rgba(0,20,60,.35)}
+.hero h1 span{color:var(--menta-forte)}
+.hero-apoio{margin-top:16px;max-width:34ch;font-size:1.125rem;line-height:1.4;color:#f3f7ff}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:20px;margin-top:20px}
+.hero-ctas .btn{min-height:46px}
+
+/* Faixa de diferenciais */
+.faixa{background:linear-gradient(100deg,#2a63cf 0,#2a63cf 5%,var(--azul-faixa) 5.1%,#0b44aa 94.9%,#2a63cf 95%);color:#fff}
+.faixa ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:1fr;gap:14px}
+.faixa li{display:flex;align-items:center;gap:16px;font-weight:700;font-size:.9375rem;line-height:1.3}
+.faixa .ico{width:38px;height:38px;color:var(--menta-forte);stroke-width:1.5}
+@media (min-width:640px){.faixa ul{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){
+  .faixa ul{grid-template-columns:repeat(5,auto);justify-content:space-between;padding:14px 0}
+  .faixa li+li{padding-left:40px;border-left:1px solid rgba(255,255,255,.28)}
+  .faixa .wrap{max-width:1260px}
+}
+
+/* Seções */
+.secao{padding:48px 0}
+@media (min-width:960px){.secao{padding:56px 0}}
+.titulo-sec{font-weight:800;font-size:clamp(1.75rem,2.4vw,2.125rem);color:var(--navy);letter-spacing:-.01em}
+.traco{display:block;width:44px;height:4px;border-radius:2px;background:var(--menta);margin-bottom:12px}
+.titulo-centro{display:flex;align-items:center;justify-content:center;gap:24px;text-align:center}
+.titulo-centro::before{content:"";width:52px;height:4px;border-radius:2px;background:var(--menta);flex:none}
+.titulo-centro{flex-wrap:wrap}
+@media (max-width:639px){.titulo-centro{flex-direction:column;gap:12px}.titulo-centro::before{width:44px}}
+.intro-sec{max-width:60ch;margin:12px auto 0;text-align:center;color:var(--texto-2)}
+
+/* Sobre */
+.sobre{padding:20px 0 22px}
+.sobre .wrap{display:grid;gap:28px}
+.sobre-texto p{margin-top:10px;font-size:.96875rem;line-height:1.5}
+.sobre-fotos{display:grid;grid-template-columns:1fr;gap:14px}
+.sobre-fotos img{width:100%;height:auto;aspect-ratio:1.85;object-fit:cover;border-radius:6px;box-shadow:0 2px 10px rgba(10,42,102,.12)}
+@media (min-width:640px){.sobre-fotos{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1024px){.sobre .wrap{grid-template-columns:380px 1fr;gap:40px;align-items:center}}
+
+/* Soluções */
+.solucoes{background:var(--fundo-2);padding:28px 0 28px}
+.cards{display:grid;gap:20px;margin-top:22px}
+@media (max-width:639px){.cards .card{gap:18px;padding:18px}.cards .card .ico{width:44px;height:44px}}
+@media (min-width:900px){.cards{grid-template-columns:1fr 1fr 1fr}}
+@media (min-width:1200px){.cards{grid-template-columns:1.1fr 1fr 1.13fr}}
+.card{display:flex;align-items:center;gap:24px;background:#fff;border:1px solid var(--borda);border-radius:6px;padding:18px 24px 18px 36px;transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(10,42,102,.10)}
+.card .ico{width:62px;height:62px;color:var(--azul);stroke-width:1.4}
+.card h3{font-size:1.0625rem;font-weight:700;color:var(--azul)}
+.card p{margin-top:4px;font-size:.90625rem;line-height:1.4;color:var(--texto-2)}
+
+/* Como trabalhamos */
+.etapas{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:20px;counter-reset:etapa}
+@media (min-width:640px){.etapas{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.etapas{grid-template-columns:repeat(4,1fr)}}
+.etapa{position:relative;padding:24px;border:1px solid var(--borda);border-radius:6px;background:#fff}
+.etapa::before{counter-increment:etapa;content:"0" counter(etapa);display:block;font-family:var(--titulo);font-weight:800;font-size:1.75rem;color:var(--azul)}
+.etapa::after{content:"";position:absolute;left:24px;top:0;width:44px;height:4px;background:var(--menta);border-radius:0 0 2px 2px}
+.etapa h3{margin-top:8px;font-size:1.0625rem;color:var(--navy)}
+.etapa p{margin-top:6px;font-size:.9375rem;line-height:1.5;color:var(--texto-2)}
+
+/* Projetos */
+.projetos{background:var(--fundo-2)}
+.grade-projetos{display:grid;gap:20px;margin-top:36px}
+@media (min-width:640px){.grade-projetos{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.grade-projetos{grid-template-columns:repeat(3,1fr)}}
+.projeto{background:#fff;border:1px solid var(--borda);border-radius:6px;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+.projeto:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(10,42,102,.10)}
+.planta{aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#dbe7ff;font-size:.875rem;text-align:center;padding:16px;
+  background-color:#0d3b8f;background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px,60px 60px,12px 12px,12px 12px}
+.planta .ico{width:48px;height:48px;color:var(--menta-forte)}
+.projeto-info{padding:18px 22px 22px}
+.etiqueta{display:inline-block;padding:2px 10px;border-radius:999px;background:#e3f9f2;color:#075e48;font-size:.8125rem;font-weight:700}
+.projeto h3{margin-top:10px;font-size:1.0625rem;color:var(--navy)}
+.projeto p{margin-top:4px;font-size:.9375rem;color:var(--texto-2)}
+
+/* Parceiros */
+.parceiros-grade{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (min-width:640px){.parceiros-grade{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1024px){.parceiros-grade{grid-template-columns:repeat(6,1fr)}}
+.parceiro{display:flex;align-items:center;justify-content:center;min-height:96px;padding:12px;border:1px dashed #b9c5d8;border-radius:6px;color:var(--texto-2);font-size:.8125rem;text-align:center;background:#fafbfd}
+
+/* Chamada */
+.chamada{position:relative;color:#fff;background:#023f8c;overflow:hidden;isolation:isolate}
+.chamada-foto{position:absolute;inset:0;z-index:-2}
+.chamada-foto img{width:100%;height:100%;object-fit:cover}
+.chamada::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(1,52,120,.94),rgba(1,63,139,.9) 50%,rgba(1,75,153,.86))}
+.chamada .wrap{display:grid;gap:24px;padding-top:32px;padding-bottom:32px;align-items:center}
+.chamada-txt{display:flex;gap:28px;align-items:center}
+.chamada-txt .ico{width:68px;height:68px;stroke-width:1.4;display:none}
+.chamada h2{font-size:clamp(1.3rem,1.7vw,1.375rem);font-weight:800}
+.chamada p{margin-top:6px;font-size:.96875rem;line-height:1.5;color:#e8efff;max-width:46ch}
+.chamada-botoes{display:flex;flex-wrap:wrap;gap:20px}
+.chamada-botoes .btn{min-width:240px}
+@media (min-width:1024px){
+  .chamada .wrap{grid-template-columns:auto auto;justify-content:center;gap:56px}
+  .chamada h2{white-space:nowrap}
+  .chamada-botoes{flex-wrap:nowrap}
+  .chamada-txt .ico{display:block}
+  .chamada-botoes{padding-left:56px;border-left:2px solid rgba(255,255,255,.35)}
+}
+
+/* Contato */
+.contato .wrap{display:grid;gap:36px}
+@media (min-width:1024px){.contato .wrap{grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}}
+.contato-lista{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px}
+.contato-lista li{display:flex;align-items:center;gap:12px;color:var(--texto-2)}
+.contato-lista .ico{width:24px;height:24px;color:var(--azul)}
+.form{display:grid;gap:16px;background:var(--fundo-2);border-radius:8px;padding:24px}
+@media (min-width:640px){.form{grid-template-columns:1fr 1fr;padding:32px}.form .largo{grid-column:1/-1}}
+.campo label{display:block;font-weight:600;font-size:.9375rem;color:var(--navy);margin-bottom:6px}
+.campo input,.campo select,.campo textarea{width:100%;min-height:48px;padding:10px 14px;font:inherit;font-size:1rem;color:var(--texto);background:#fff;border:1px solid #b9c5d8;border-radius:6px}
+.campo textarea{min-height:120px;resize:vertical}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:3px solid var(--menta);outline-offset:1px;border-color:var(--azul)}
+.campo .erro{display:none;margin-top:6px;font-size:.875rem;color:#b42318}
+.campo.invalido input,.campo.invalido select{border-color:#b42318}
+.campo.invalido .erro{display:block}
+.form .btn{justify-self:start}
+@media (max-width:639px){.form .btn{width:100%}}
+.form-nota{font-size:.875rem;color:var(--texto-2)}
+
+/* Rodapé */
+.rodape{border-top:1px solid var(--borda);background:#fff;padding:20px 0 24px;font-size:.8125rem;color:#33415a}
+.rodape .wrap{display:grid;gap:18px;align-items:center}
+.rodape-marca{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+.rodape-marca img{height:40px;width:auto}
+.rodape-dados strong{display:block;font-weight:700;color:var(--navy-2)}
+.rodape-local{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--navy-2)}
+.rodape-local .ico{width:24px;height:24px}
+.rodape-creditos{grid-column:1/-1;font-size:.75rem;color:#5a6478}
+.rodape-creditos a{display:inline-block;padding:2px 0}
+@media (min-width:900px){
+  .rodape .wrap{grid-template-columns:1fr auto;max-width:1220px}
+  .rodape-marca{gap:28px}
+  .rodape-dados{padding-left:28px;border-left:1px solid #c9d2e0}
+  .rodape-local{padding-left:32px;border-left:1px solid #c9d2e0;min-height:36px}
+}
+
+/* WhatsApp flutuante */
+.whats-flutuante{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--whats);color:#fff;box-shadow:0 8px 22px rgba(0,0,0,.25);transition:transform .2s ease}
+.whats-flutuante:hover{transform:translateY(-2px)}
+.whats-flutuante .ico{width:30px;height:30px}
+
+/* Animações: só transform e opacity; escondido só com JS */
+html.js .rv{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(var(--d,0) * 85ms)}
+html.js .rv.visivel{opacity:1;transform:none}
+@keyframes entra{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes sobe{from{transform:translateY(14px)}to{transform:none}}
+html.js .hero .entra{animation:entra .7s var(--ease) both;animation-delay:calc(var(--d,0) * 90ms)}
+html.js .hero h1{animation:sobe .7s var(--ease) both;animation-delay:90ms}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .rv{opacity:1;transform:none;transition:none}
+  html.js .hero .entra,html.js .hero h1{animation:none}
+  .btn,.card,.projeto,.whats-flutuante{transition:none}
+  .btn:hover,.card:hover,.projeto:hover,.whats-flutuante:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-whats" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.88 9.88M20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M11 17h1.5v-3"/></symbol>
+  <symbol id="i-capacete" viewBox="0 0 24 24"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5M14 6a6 6 0 0 1 6 6v3M4 15v-3a6 6 0 0 1 6-6"/><rect x="2" y="15" width="20" height="4" rx="1"/></symbol>
+  <symbol id="i-fabrica" viewBox="0 0 24 24"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1M12 18h1M7 18h1"/></symbol>
+  <symbol id="i-engrenagem" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-floco" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20M20 16l-4-4 4-4M4 8l4 4-4 4M16 4l-4 4-4-4M8 20l4-4 4 4"/></symbol>
+  <symbol id="i-ferramentas" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/><path d="M3.5 3.5l6 6M3 6.5L6.5 3M14 14l6 6"/></symbol>
+  <symbol id="i-email" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-local" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-planta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h7v12M10 14h11M15 3v6h6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Ecopi, voltar ao início">
+      <img src="imagens/logo/logo-ecopi-256.webp" alt="Ecopi" width="128" height="50">
+      <span class="marca-sub" aria-hidden="true">Engenharia especializada<br>em frigoríficos</span>
+    </a>
+    <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg>
+      <span class="sr-only">Abrir menu</span>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Menu principal">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#a-ecopi">A Ecopi</a></li>
+        <li><a href="#solucoes">Soluções</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-menta topo-cta js-wa" href="https://wa.me/?text=Ol%C3%A1%2C%20Ecopi!%20Gostaria%20de%20falar%20com%20um%20especialista%20sobre%20um%20projeto%20de%20frigor%C3%ADfico." target="_blank" rel="noopener noreferrer">
+      <svg class="ico ico-cheio" aria-hidden="true"><use href="#i-whats"/></svg>Fale com um Especialista
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+    <div class="hero-foto">
+      <img src="imagens/fotos/frigorifico-docas-1920.webp" srcset="imagens/fotos/frigorifico-docas-960.webp 960w, imagens/fotos/frigorifico-docas-1920.webp 1920w" sizes="100vw" width="1920" height="1011" alt="Fachada de frigorífico com docas de carga (foto ilustrativa)" fetchpriority="high">
+    </div>
+    <div class="wrap">
+      <p class="olho entra" style="--d:0">Engenharia especializada em frigoríficos</p>
+      <h1 id="titulo-hero">Construção e Reforma de <span>Frigoríficos</span></h1>
+      <p class="hero-apoio entra" style="--d:2">Soluções completas de engenharia para unidades de abate, processamento e armazenamento de carnes.</p>
+      <div class="hero-ctas entra" style="--d:3">
+        <a class="btn btn-menta js-wa" href="https://wa.me/?text=Ol%C3%A1%2C%20Ecopi!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20frigor%C3%ADfico." target="_blank" rel="noopener noreferrer">Solicite um Orçamento <svg class="ico" aria-hidden="true" style="stroke-width:2.2"><use href="#i-seta"/></svg></a>
+        <a class="btn btn-contorno" href="#projetos">Conheça Nossos Projetos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa" aria-label="Diferenciais da Ecopi">
+    <div class="wrap">
+      <ul>
+        <li class="rv" style="--d:0"><svg class="ico" aria-hidden="true"><use href="#i-calendario"/></svg>Mais de 45 anos<br>de experiência</li>
+        <li class="rv" style="--d:1"><svg class="ico" aria-hidden="true"><use href="#i-capacete"/></svg>Especialização<br>em Frigoríficos</li>
+        <li class="rv" style="--d:2"><svg class="ico" aria-hidden="true"><use href="#i-fabrica"/></svg>Construção<br>de Novas Plantas</li>
+        <li class="rv" style="--d:3"><svg class="ico" aria-hidden="true"><use href="#i-engrenagem"/></svg>Reforma e<br>Ampliação</li>
+        <li class="rv" style="--d:4"><svg class="ico" aria-hidden="true"><use href="#i-floco"/></svg>Câmaras Frias e<br>Infraestrutura</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sobre" id="a-ecopi" aria-labelledby="titulo-sobre">
+    <div class="wrap">
+      <div class="sobre-texto rv">
+        <span class="traco" aria-hidden="true"></span>
+        <h2 class="titulo-sec" id="titulo-sobre">Sobre a Ecopi</h2>
+        <p><strong>Desde 1979</strong>, a Ecopi (Habitação Empreendimentos e Projetos Ltda.) atua exclusivamente na construção e reforma de frigoríficos, com soluções de engenharia que atendem às exigências técnicas, sanitárias e operacionais do setor de carnes.</p>
+      </div>
+      <div class="sobre-fotos">
+        <img class="rv" style="--d:1" src="imagens/fotos/sala-processamento-640.webp" srcset="imagens/fotos/sala-processamento-640.webp 640w, imagens/fotos/sala-processamento-1000.webp 1000w" sizes="(min-width:1024px) 290px, (min-width:640px) 33vw, 100vw" width="640" height="346" loading="lazy" alt="Sala de processamento de carnes com bancadas e carrinhos de inox (foto ilustrativa)">
+        <img class="rv" style="--d:2" src="imagens/fotos/camara-fria-640.webp" srcset="imagens/fotos/camara-fria-640.webp 640w, imagens/fotos/camara-fria-1000.webp 1000w" sizes="(min-width:1024px) 290px, (min-width:640px) 33vw, 100vw" width="640" height="346" loading="lazy" alt="Câmara fria com paredes isoladas e tubulação de refrigeração (foto ilustrativa)">
+        <img class="rv" style="--d:3" src="imagens/fotos/casa-de-maquinas-640.webp" srcset="imagens/fotos/casa-de-maquinas-640.webp 640w, imagens/fotos/casa-de-maquinas-1000.webp 1000w" sizes="(min-width:1024px) 290px, (min-width:640px) 33vw, 100vw" width="640" height="346" loading="lazy" alt="Compressor de refrigeração industrial na casa de máquinas (foto ilustrativa)">
+      </div>
+    </div>
+  </section>
+
+  <section class="solucoes" id="solucoes" aria-labelledby="titulo-solucoes">
+    <div class="wrap">
+      <h2 class="titulo-sec titulo-centro rv" id="titulo-solucoes">Nossas Soluções</h2>
+      <div class="cards">
+        <article class="card rv" style="--d:1">
+          <svg class="ico" aria-hidden="true"><use href="#i-fabrica"/></svg>
+          <div><h3>Construção de Frigoríficos</h3><p>Implantação completa de unidades de abate, processamento e armazenagem.</p></div>
+        </article>
+        <article class="card rv" style="--d:2">
+          <svg class="ico" aria-hidden="true"><use href="#i-ferramentas"/></svg>
+          <div><h3>Reforma e Ampliação</h3><p>Adequação, modernização e expansão de estruturas frigoríficas existentes.</p></div>
+        </article>
+        <article class="card rv" style="--d:3">
+          <svg class="ico" aria-hidden="true"><use href="#i-floco"/></svg>
+          <div><h3>Câmaras Frias e Infraestrutura</h3><p>Projetos de refrigeração, áreas de processamento, utilidades e infraestrutura industrial.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="como-trabalhamos" aria-labelledby="titulo-etapas">
+    <div class="wrap">
+      <h2 class="titulo-sec titulo-centro rv" id="titulo-etapas">Como Trabalhamos</h2>
+      <p class="intro-sec rv" style="--d:1">Do primeiro contato à entrega da obra, um caminho claro para o seu frigorífico sair do papel ou voltar a operar melhor.</p>
+      <ol class="etapas">
+        <li class="etapa rv" style="--d:1"><h3>Visita e diagnóstico</h3><p>Entendemos a operação, a capacidade desejada e as condições da área ou da planta atual.</p></li>
+        <li class="etapa rv" style="--d:2"><h3>Projeto de engenharia</h3><p>Projeto pensado para as exigências técnicas e sanitárias do setor de carnes.</p></li>
+        <li class="etapa rv" style="--d:3"><h3>Execução da obra</h3><p>Construção, reforma ou ampliação com planejamento para reduzir o impacto na produção.</p></li>
+        <li class="etapa rv" style="--d:4"><h3>Entrega e suporte</h3><p>Planta pronta para operar, com acompanhamento na fase de partida.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="secao projetos" id="projetos" aria-labelledby="titulo-projetos">
+    <div class="wrap">
+      <h2 class="titulo-sec titulo-centro rv" id="titulo-projetos">Nossos Projetos</h2>
+      <p class="intro-sec rv" style="--d:1">Plantas de frigoríficos projetadas e executadas pela Ecopi.</p>
+      <div class="grade-projetos">
+        <!-- PENDENTE: trocar cada .planta por <img> da planta convertida do DWG (imagens/projetos/) e preencher nome, cidade e tipo -->
+        <article class="projeto rv" style="--d:1">
+          <div class="planta"><svg class="ico" aria-hidden="true"><use href="#i-planta"/></svg>[PLACEHOLDER: planta do projeto 1]</div>
+          <div class="projeto-info"><span class="etiqueta">Construção</span><h3>[PLACEHOLDER: nome do frigorífico]</h3><p>[PLACEHOLDER: cidade/UF]</p></div>
+        </article>
+        <article class="projeto rv" style="--d:2">
+          <div class="planta"><svg class="ico" aria-hidden="true"><use href="#i-planta"/></svg>[PLACEHOLDER: planta do projeto 2]</div>
+          <div class="projeto-info"><span class="etiqueta">Reforma</span><h3>[PLACEHOLDER: nome do frigorífico]</h3><p>[PLACEHOLDER: cidade/UF]</p></div>
+        </article>
+        <article class="projeto rv" style="--d:3">
+          <div class="planta"><svg class="ico" aria-hidden="true"><use href="#i-planta"/></svg>[PLACEHOLDER: planta do projeto 3]</div>
+          <div class="projeto-info"><span class="etiqueta">Ampliação</span><h3>[PLACEHOLDER: nome do frigorífico]</h3><p>[PLACEHOLDER: cidade/UF]</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="parceiros" aria-labelledby="titulo-parceiros">
+    <div class="wrap">
+      <h2 class="titulo-sec titulo-centro rv" id="titulo-parceiros">Onde Já Construímos e Reformamos</h2>
+      <p class="intro-sec rv" style="--d:1">Frigoríficos que contaram com a engenharia da Ecopi.</p>
+      <!-- PENDENTE: trocar cada item pelo logo do parceiro (imagens/parceiros/) com alt = nome da empresa -->
+      <ul class="parceiros-grade">
+        <li class="parceiro rv" style="--d:1">[PLACEHOLDER: logo do parceiro]</li>
+        <li class="parceiro rv" style="--d:2">[PLACEHOLDER: logo do parceiro]</li>
+        <li class="parceiro rv" style="--d:3">[PLACEHOLDER: logo do parceiro]</li>
+        <li class="parceiro rv" style="--d:4">[PLACEHOLDER: logo do parceiro]</li>
+        <li class="parceiro rv" style="--d:5">[PLACEHOLDER: logo do parceiro]</li>
+        <li class="parceiro rv" style="--d:6">[PLACEHOLDER: logo do parceiro]</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="chamada" aria-labelledby="titulo-chamada">
+    <div class="chamada-foto"><img src="imagens/fotos/estrutura-metalica-1920.webp" srcset="imagens/fotos/estrutura-metalica-960.webp 960w, imagens/fotos/estrutura-metalica-1920.webp 1920w" sizes="100vw" width="1920" height="640" loading="lazy" alt="Estrutura metálica de galpão industrial em construção (foto ilustrativa)"></div>
+    <div class="wrap">
+      <div class="chamada-txt rv">
+        <svg class="ico" aria-hidden="true"><use href="#i-capacete"/></svg>
+        <div>
+          <h2 id="titulo-chamada">Vamos conversar sobre o seu projeto?</h2>
+          <p>Solicite um orçamento e conte com a experiência da Ecopi na construção e reforma de frigoríficos.</p>
+        </div>
+      </div>
+      <div class="chamada-botoes rv" style="--d:1">
+        <a class="btn btn-verde js-wa" href="https://wa.me/?text=Ol%C3%A1%2C%20Ecopi!%20Gostaria%20de%20falar%20com%20um%20especialista%20sobre%20um%20projeto%20de%20frigor%C3%ADfico." target="_blank" rel="noopener noreferrer"><svg class="ico ico-cheio" aria-hidden="true"><use href="#i-whats"/></svg>Fale com um Especialista</a>
+        <a class="btn btn-contorno" href="#contato"><svg class="ico" aria-hidden="true"><use href="#i-email"/></svg>Enviar Mensagem</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao contato" id="contato" aria-labelledby="titulo-contato">
+    <div class="wrap">
+      <div class="rv">
+        <span class="traco" aria-hidden="true"></span>
+        <h2 class="titulo-sec" id="titulo-contato">Fale com a Ecopi</h2>
+        <p style="margin-top:12px;color:var(--texto-2)">Conte rapidamente o que você precisa. A mensagem abre pronta no WhatsApp e um especialista responde por lá.</p>
+        <ul class="contato-lista">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-local"/></svg>Goiânia (GO)</li>
+          <li><svg class="ico ico-cheio" aria-hidden="true"><use href="#i-whats"/></svg><span>WhatsApp: [PLACEHOLDER: número]</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-email"/></svg><span>E-mail: [PLACEHOLDER: e-mail]</span></li>
+        </ul>
+      </div>
+      <form class="form rv" style="--d:1" id="form-contato" novalidate>
+        <div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required maxlength="80"><p class="erro" id="e-nome">Informe seu nome.</p></div>
+        <div class="campo"><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" autocomplete="organization" maxlength="100"></div>
+        <div class="campo"><label for="f-cidade">Cidade / UF da obra</label><input id="f-cidade" name="cidade" maxlength="80"></div>
+        <div class="campo"><label for="f-tipo">Tipo de obra</label>
+          <select id="f-tipo" name="tipo" required>
+            <option value="">Selecione</option>
+            <option>Construção de nova planta</option>
+            <option>Reforma</option>
+            <option>Ampliação</option>
+            <option>Câmaras frias e refrigeração</option>
+            <option>Outro</option>
+          </select><p class="erro" id="e-tipo">Escolha o tipo de obra.</p></div>
+        <div class="campo largo"><label for="f-msg">Mensagem</label><textarea id="f-msg" name="mensagem" maxlength="800" placeholder="Ex.: capacidade de abate, área disponível, prazo desejado"></textarea></div>
+        <div class="largo"><button class="btn btn-menta" type="submit"><svg class="ico ico-cheio" aria-hidden="true"><use href="#i-whats"/></svg>Enviar pelo WhatsApp</button></div>
+        <p class="form-nota largo">Seus dados vão só na mensagem do WhatsApp. Nada fica salvo neste site.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape-marca">
+      <img src="imagens/logo/logo-ecopi-256.webp" alt="Ecopi" width="103" height="40" loading="lazy">
+      <p class="rodape-dados"><strong>Habitação Empreendimentos e Projetos Ltda.</strong>CNPJ: 02.702.421/0001-90 &nbsp;|&nbsp; Desde 10 de julho de 1979</p>
+    </div>
+    <p class="rodape-local"><svg class="ico" aria-hidden="true"><use href="#i-local"/></svg>Goiânia (GO)</p>
+    <p class="rodape-creditos">Fotos ilustrativas: <a href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">Pexels</a>. Serão substituídas por fotos de obras da Ecopi.</p>
+  </div>
+</footer>
+
+<a class="whats-flutuante js-wa" href="https://wa.me/?text=Ol%C3%A1%2C%20Ecopi!%20Vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20um%20projeto%20de%20frigor%C3%ADfico." target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Ecopi no WhatsApp">
+  <svg class="ico ico-cheio" aria-hidden="true"><use href="#i-whats"/></svg>
+</a>
+
+<script>
+(function(){
+  // PENDENTE: número do WhatsApp só com dígitos, com país e DDD (ex.: 5562999998888). Vazio = abre o WhatsApp para escolher o contato.
+  var WHATSAPP = '';
+  function linkWhats(texto){ return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto); }
+  if (WHATSAPP) document.querySelectorAll('.js-wa').forEach(function(a){ a.href = a.href.replace('https://wa.me/?', 'https://wa.me/' + WHATSAPP + '?'); });
+
+  // Menu mobile
+  var botao = document.querySelector('.abrir-menu'), menu = document.getElementById('menu-principal');
+  function fechar(){ menu.classList.remove('aberto'); botao.setAttribute('aria-expanded','false'); botao.querySelector('use').setAttribute('href','#i-menu'); botao.querySelector('.sr-only').textContent='Abrir menu'; }
+  botao.addEventListener('click', function(){
+    var aberto = menu.classList.toggle('aberto');
+    botao.setAttribute('aria-expanded', aberto);
+    botao.querySelector('use').setAttribute('href', aberto ? '#i-fechar' : '#i-menu');
+    botao.querySelector('.sr-only').textContent = aberto ? 'Fechar menu' : 'Abrir menu';
+  });
+  menu.addEventListener('click', function(e){ if (e.target.closest('a')) fechar(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('aberto')) { fechar(); botao.focus(); } });
+
+  // Entrada dos elementos ao rolar
+  var itens = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('visivel'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    itens.forEach(function(el){ io.observe(el); });
+  } else { itens.forEach(function(el){ el.classList.add('visivel'); }); }
+
+  // Item do menu da seção atual
+  var links = {}; document.querySelectorAll('.menu a').forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
+  var spy = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting && links[e.target.id]) { Object.values(links).forEach(function(a){ a.removeAttribute('aria-current'); }); links[e.target.id].setAttribute('aria-current','true'); } }); }, { rootMargin: '-45% 0px -50% 0px' });
+  Object.keys(links).forEach(function(id){ var s = document.getElementById(id); if (s) spy.observe(s); });
+
+  // Formulário: valida e abre o WhatsApp com a mensagem pronta
+  var form = document.getElementById('form-contato');
+  function valida(id){ var c = document.getElementById(id), ok = c.value.trim() !== ''; c.closest('.campo').classList.toggle('invalido', !ok); c.setAttribute('aria-invalid', !ok); if (!ok) c.setAttribute('aria-describedby', 'e-' + id.slice(2)); else c.removeAttribute('aria-describedby'); return ok; }
+  ['f-nome','f-tipo'].forEach(function(id){ document.getElementById(id).addEventListener('change', function(){ valida(id); }); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var okNome = valida('f-nome'), okTipo = valida('f-tipo');
+    if (!okNome || !okTipo) { document.getElementById(okNome ? 'f-tipo' : 'f-nome').focus(); return; }
+    var v = function(id){ return document.getElementById(id).value.trim(); };
+    var texto = 'Olá, Ecopi! Vim pelo site.\n' +
+      'Nome: ' + v('f-nome') + '\n' +
+      (v('f-empresa') ? 'Empresa: ' + v('f-empresa') + '\n' : '') +
+      (v('f-cidade') ? 'Cidade da obra: ' + v('f-cidade') + '\n' : '') +
+      'Tipo de obra: ' + v('f-tipo') +
+      (v('f-msg') ? '\nMensagem: ' + v('f-msg') : '');
+    window.open(linkWhats(texto), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
